@@ -1,0 +1,20 @@
+rag-portfolio/
+├── app/
+│   ├── __init__.py
+│   ├── ingest.py          # Indeksowanie dokumentów
+│   ├── rag_chain.py       # Główna logika RAG
+│   ├── ui.py              # Streamlit UI
+│   └── eval_rag.py        # Ewaluacja systemu
+├── data/                  # Folder na dokumenty źródłowe
+│   └── .gitkeep
+├── tests/
+│   ├── __init__.py
+│   ├── test_ingest.py
+│   ├── test_rag_chain.py
+│   └── test_eval.py
+├── chroma_db/             # Baza wektorowa (tworzona automatycznie)
+├── config.py              # Konfiguracja systemu
+├── requirements.txt       # Zależności
+├── .env.example          # Przykład zmiennych środowiskowych
+├── .gitignore
+└── README.md             # Dokumentacja

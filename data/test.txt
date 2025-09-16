@@ -1,0 +1,15 @@
+To jest testowy dokument.
+
+Stanowisko: Python Developer
+
+Wymagania:
+- Python 3.8+
+- Django lub Flask
+- PostgreSQL
+- Git
+- 3 lata doświadczenia
+
+Benefity:
+- Praca zdalna
+- Karta sportowa
+- Ubezpieczenie

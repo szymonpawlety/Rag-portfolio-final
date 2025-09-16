@@ -1,0 +1,60 @@
+Stanowisko: Senior Python Developer
+
+OPIS FIRMY:
+Jesteśmy dynamicznie rozwijającą się firmą technologiczną specjalizującą się w rozwiązaniach AI i Machine Learning. Nasz zespół składa się z 50 pasjonatów technologii. Pracujemy w modelu hybrydowym z biurem w Warszawie.
+
+OPIS STANOWISKA:
+Poszukujemy doświadczonego Python Developera do zespołu rozwoju platform AI. Będziesz odpowiedzialny za projektowanie i implementację skalowalnych systemów backendowych oraz integrację modeli ML.
+
+WYMAGANIA PODSTAWOWE:
+- Minimum 5 lat doświadczenia w Python
+- Bardzo dobra znajomość Django lub FastAPI
+- Doświadczenie z bazami danych PostgreSQL i Redis
+- Praktyczna znajomość Docker i Kubernetes
+- Umiejętność pracy z Git i CI/CD (GitLab/GitHub Actions)
+- Znajomość wzorców projektowych i clean code
+- Doświadczenie w pisaniu testów (pytest, unittest)
+- Język angielski na poziomie B2
+
+WYMAGANIA DODATKOWE (MILE WIDZIANE):
+- Doświadczenie z LangChain lub podobnymi frameworkami AI
+- Znajomość AWS lub GCP
+- Doświadczenie z Celery i kolejkami zadań
+- Znajomość Elasticsearch
+- Certyfikaty cloud (AWS/GCP/Azure)
+
+ZAKRES OBOWIĄZKÓW:
+- Rozwój i utrzymanie aplikacji backendowych w Python
+- Projektowanie architektury mikroserwisów
+- Integracja z zewnętrznymi API i serwisami
+- Optymalizacja wydajności aplikacji
+- Code review i mentoring młodszych developerów
+- Współpraca z zespołem Data Science
+- Udział w planowaniu sprintów
+
+OFERUJEMY - BENEFITY:
+- Wynagrodzenie: 20 000 - 28 000 PLN brutto (B2B: 25 000 - 35 000 PLN netto)
+- Prywatna opieka medyczna (Luxmed)
+- Karta MultiSport Plus
+- Budżet szkoleniowy 5000 PLN/rok
+- Dofinansowanie kursów językowych
+- Elastyczne godziny pracy (core hours 10-15)
+- Możliwość pracy zdalnej (3 dni w tygodniu)
+- Nowoczesny sprzęt (MacBook Pro M3 lub Dell XPS)
+- Parking dla pracowników
+- Świeże owoce i przekąski w biurze
+- Integracje zespołowe i wyjazdy firmowe
+- Dodatkowy dzień wolny w dniu urodzin
+- Brak dress code'u
+- Możliwość rozwoju w kierunku Team Lead
+
+PROCES REKRUTACJI:
+1. Rozmowa HR (30 min online)
+2. Zadanie techniczne (do wykonania w domu)
+3. Rozmowa techniczna (1.5h online/onsite)
+4. Rozmowa z managerem (45 min)
+5. Oferta
+
+Lokalizacja: Warszawa, ul. Puławska 111 (metro Wilanowska)
+Typ umowy: Umowa o pracę lub B2B
+Start: ASAP

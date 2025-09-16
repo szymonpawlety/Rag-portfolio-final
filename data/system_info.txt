@@ -1,0 +1,25 @@
+To jest dokument testowy systemu RAG.
+
+INFORMACJE O SYSTEMIE:
+System RAG (Retrieval-Augmented Generation) służy do odpowiadania na pytania na podstawie dokumentów.
+
+GŁÓWNE FUNKCJE:
+- Indeksowanie dokumentów PDF, TXT, MD, DOCX
+- Wyszukiwanie semantyczne
+- Generowanie odpowiedzi z użyciem LLM
+- Cytowanie źródeł
+
+WYMAGANIA TECHNICZNE:
+- Python 3.8 lub wyższy
+- Ollama z modelem llama3.1:8b
+- 8GB RAM minimum
+- Miejsce na dysku dla bazy wektorowej
+
+TECHNOLOGIE:
+- LangChain - framework dla LLM
+- ChromaDB - baza wektorowa
+- Streamlit - interfejs webowy
+- Sentence Transformers - embeddingi
+
+AUTOR: System stworzony jako projekt portfolio.
+DATA: Wrzesień 2025
